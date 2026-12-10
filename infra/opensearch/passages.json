@@ -1,0 +1,22 @@
+{
+  "settings": {"index": {"knn": true, "number_of_shards": 1, "number_of_replicas": 0}},
+  "mappings": {"dynamic": "strict", "properties": {
+    "id": {"type": "keyword"},
+    "act_id": {"type": "keyword"},
+    "edition_id": {"type": "keyword"},
+    "provision_id": {"type": "keyword"},
+    "provision_version_id": {"type": "keyword"},
+    "number_normalized": {"type": "keyword"},
+    "act_type": {"type": "keyword"},
+    "topic": {"type": "keyword"},
+    "path": {"type": "keyword"},
+    "title": {"type": "text", "analyzer": "russian"},
+    "text": {"type": "text", "analyzer": "russian"},
+    "valid_from": {"type": "date", "format": "strict_date"},
+    "valid_to": {"type": "date", "format": "strict_date"},
+    "validity_verified": {"type": "boolean"},
+    "source_url": {"type": "keyword", "index": false},
+    "source_sha256": {"type": "keyword"},
+    "embedding": {"type": "knn_vector", "dimension": 384, "method": {"name": "hnsw", "engine": "lucene", "space_type": "cosinesimil"}}
+  }}
+}

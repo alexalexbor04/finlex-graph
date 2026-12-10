@@ -1,0 +1,11 @@
+{
+  "status": "planned_sources_not_imported",
+  "official_catalogs": [
+    {"name":"Official legal information portal", "url":"https://pravo.gov.ru/"},
+    {"name":"Bank of Russia: banking sector", "url":"https://www.cbr.ru/banking_sector/acts/"},
+    {"name":"Bank of Russia: national payment system", "url":"https://www.cbr.ru/PSystem/acts"},
+    {"name":"Bank of Russia: bulletin search", "url":"https://www.cbr.ru/about_br/publ/vestnik-search/"}
+  ],
+  "initial_target_act_numbers": ["86-FZ", "395-1", "115-FZ", "161-FZ", "762-P"],
+  "imported_documents": []
+}

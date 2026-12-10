@@ -1,0 +1,859 @@
+{
+  "dataset_id": "expanded-publications-history-v1",
+  "annotation": "assistant_prepared_source_based_known_targets_not_exhaustive_not_expert_reviewed",
+  "expected_publications": 522,
+  "expected_history": 302,
+  "new_queries": [
+    {
+      "id": "T01",
+      "category": "6104-У",
+      "query": "Как изменилось кодирование разовых и регулярных выплат гражданам в реквизите 20 по указанию 2022 года?",
+      "targets": [
+        {
+          "number": "6104-У",
+          "path": "п. 1.1",
+          "source_sha256": "1e06a20093ea63ca2ab830b321f2d79e023d693bb24a8080a011b493a7cdbafb",
+          "first_page": 57,
+          "last_page": 58
+        }
+      ],
+      "rationale": "Виды доходов 1–5 в приложении 1."
+    },
+    {
+      "id": "T02",
+      "category": "6104-У",
+      "query": "Как указание от 25 марта 2022 года предписывает заполнять поле 15.5 платёжного распоряжения?",
+      "targets": [
+        {
+          "number": "6104-У",
+          "path": "п. 1.2",
+          "source_sha256": "1e06a20093ea63ca2ab830b321f2d79e023d693bb24a8080a011b493a7cdbafb",
+          "first_page": 58,
+          "last_page": 58
+        }
+      ],
+      "rationale": "Новая редакция графы 3 реквизита 15.5 приложения 12."
+    },
+    {
+      "id": "T03",
+      "category": "6104-У",
+      "query": "С какого дня вступило в силу указание 6104-У об изменении кодов дохода?",
+      "targets": [
+        {
+          "number": "6104-У",
+          "path": "п. 2",
+          "source_sha256": "1e06a20093ea63ca2ab830b321f2d79e023d693bb24a8080a011b493a7cdbafb",
+          "first_page": 58,
+          "last_page": 58
+        }
+      ],
+      "rationale": "Дата вступления в силу 1 мая 2022 года."
+    },
+    {
+      "id": "T04",
+      "category": "7079-У",
+      "query": "Каким изменением 2025 года введено использование альбома электронных сообщений при составлении платёжных распоряжений?",
+      "targets": [
+        {
+          "number": "7079-У",
+          "path": "п. 1.3",
+          "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+          "first_page": 31,
+          "last_page": 32
+        }
+      ],
+      "rationale": "Полная новая редакция пункта 1.12."
+    },
+    {
+      "id": "T05",
+      "category": "7079-У",
+      "query": "Каким предписанием изменяющего указания 7079-У дополнен структурный контроль электронных платёжных распоряжений?",
+      "targets": [
+        {
+          "number": "7079-У",
+          "path": "п. 1.6",
+          "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+          "first_page": 32,
+          "last_page": 32
+        }
+      ],
+      "rationale": "Дополнение пункта 2.6."
+    },
+    {
+      "id": "T06",
+      "category": "7079-У",
+      "query": "Какой новый план счетов заменяет прежний в реквизите 9 приложения 1 согласно изменениям от 17 июня 2025 года?",
+      "targets": [
+        {
+          "number": "7079-У",
+          "path": "п. 1.8",
+          "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+          "first_page": 32,
+          "last_page": 32
+        }
+      ],
+      "rationale": "Замена ссылки 579-П на 809-П."
+    },
+    {
+      "id": "T07",
+      "category": "7079-У",
+      "query": "Когда вступают в силу изменения правил перевода, утверждённые Банком России 17 июня 2025 года?",
+      "targets": [
+        {
+          "number": "7079-У",
+          "path": "п. 2",
+          "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+          "first_page": 32,
+          "last_page": 32
+        }
+      ],
+      "rationale": "Дата 1 апреля 2026 года."
+    },
+    {
+      "id": "T08",
+      "category": "5286-У",
+      "query": "Какие три кода доходов устанавливались первоначальной публикацией 5286-У для выплат гражданам?",
+      "targets": [
+        {
+          "number": "5286-У",
+          "path": "п. 1",
+          "source_sha256": "1cbaeed3e05aecb7d4c0150f9b0aa496b9395f4e7ab1ccf295aa22a903962364",
+          "first_page": 37,
+          "last_page": 37
+        }
+      ],
+      "rationale": "Перечень кодов 1–3."
+    },
+    {
+      "id": "T09",
+      "category": "5286-У",
+      "query": "В каком случае по указанию 5286-У 2019 года код вида дохода не проставлялся?",
+      "targets": [
+        {
+          "number": "5286-У",
+          "path": "п. 2",
+          "source_sha256": "1cbaeed3e05aecb7d4c0150f9b0aa496b9395f4e7ab1ccf295aa22a903962364",
+          "first_page": 37,
+          "last_page": 37
+        }
+      ],
+      "rationale": "Условие отсутствия кода."
+    },
+    {
+      "id": "T10",
+      "category": "5286-У",
+      "query": "В каком поле банковского ордера указывался код дохода по первоначальному указанию 5286-У?",
+      "targets": [
+        {
+          "number": "5286-У",
+          "path": "п. 3",
+          "source_sha256": "1cbaeed3e05aecb7d4c0150f9b0aa496b9395f4e7ab1ccf295aa22a903962364",
+          "first_page": 37,
+          "last_page": 37
+        }
+      ],
+      "rationale": "Свободный реквизит банковского ордера."
+    },
+    {
+      "id": "T11",
+      "category": "5286-У",
+      "query": "Куда переносился код дохода при частичном исполнении перевода по указанию 5286-У?",
+      "targets": [
+        {
+          "number": "5286-У",
+          "path": "п. 4",
+          "source_sha256": "1cbaeed3e05aecb7d4c0150f9b0aa496b9395f4e7ab1ccf295aa22a903962364",
+          "first_page": 37,
+          "last_page": 37
+        }
+      ],
+      "rationale": "Реквизит 20 платёжного ордера."
+    },
+    {
+      "id": "T12",
+      "category": "2945-У",
+      "query": "В каких случаях банк мог использовать банковский ордер для собственных операций по счетам по публикации 2013 года?",
+      "targets": [
+        {
+          "number": "2945-У",
+          "path": "п. 1",
+          "source_sha256": "34bf412fd7b3645d6a23d754401b60505c72a22b2a946ada6a4a7028b3a34f80",
+          "first_page": 39,
+          "last_page": 39
+        }
+      ],
+      "rationale": "Условия применения банковского ордера."
+    },
+    {
+      "id": "T13",
+      "category": "2945-У",
+      "query": "Допускалось ли устанавливать дополнительные поля банковского ордера по его первоначальным правилам?",
+      "targets": [
+        {
+          "number": "2945-У",
+          "path": "п. 2",
+          "source_sha256": "34bf412fd7b3645d6a23d754401b60505c72a22b2a946ada6a4a7028b3a34f80",
+          "first_page": 39,
+          "last_page": 39
+        }
+      ],
+      "rationale": "Дополнительные реквизиты определяются банком."
+    },
+    {
+      "id": "T14",
+      "category": "2945-У",
+      "query": "Как оформить бумажный банковский ордер, если все счета и суммы не помещаются на одном листе A4?",
+      "targets": [
+        {
+          "number": "2945-У",
+          "path": "п. 3",
+          "source_sha256": "34bf412fd7b3645d6a23d754401b60505c72a22b2a946ada6a4a7028b3a34f80",
+          "first_page": 39,
+          "last_page": 39
+        }
+      ],
+      "rationale": "Многостраничная форма."
+    },
+    {
+      "id": "T15",
+      "category": "2945-У",
+      "query": "Как в исходных правилах банковского ордера отражаются операции по одному счёту с несколькими корреспондирующими счетами?",
+      "targets": [
+        {
+          "number": "2945-У",
+          "path": "п. 4",
+          "source_sha256": "34bf412fd7b3645d6a23d754401b60505c72a22b2a946ada6a4a7028b3a34f80",
+          "first_page": 39,
+          "last_page": 39
+        }
+      ],
+      "rationale": "Отдельные строки для счетов и сумм."
+    },
+    {
+      "id": "T16",
+      "category": "2945-У",
+      "query": "Как указывается содержание операции в электронном банковском ордере, включая условное обозначение назначения платежа?",
+      "targets": [
+        {
+          "number": "2945-У",
+          "path": "Приложение 1 / реквизит 24",
+          "source_sha256": "34bf412fd7b3645d6a23d754401b60505c72a22b2a946ada6a4a7028b3a34f80",
+          "first_page": 42,
+          "last_page": 42
+        }
+      ],
+      "rationale": "Описание реквизита 24."
+    },
+    {
+      "id": "T17",
+      "category": "2945-У",
+      "query": "Какой свободный реквизит позволяет однозначно определить электронный банковский ордер по таблице первоначальной публикации?",
+      "targets": [
+        {
+          "number": "2945-У",
+          "path": "Приложение 1 / реквизит 27",
+          "source_sha256": "34bf412fd7b3645d6a23d754401b60505c72a22b2a946ada6a4a7028b3a34f80",
+          "first_page": 43,
+          "last_page": 43
+        }
+      ],
+      "rationale": "Реквизит 27."
+    },
+    {
+      "id": "T18",
+      "category": "499-П",
+      "query": "В какой срок после операции следовало установить выгодоприобретателя, если до начала обслуживания его нельзя было определить, по первоначальной публикации 499-П?",
+      "targets": [
+        {
+          "number": "499-П",
+          "path": "п. 1.5",
+          "source_sha256": "62c24e1e8a5145c48d7002b8c6c47b95253d7c53f5d9bc4e1af72f06b8ef4d3c",
+          "first_page": 51,
+          "last_page": 51
+        }
+      ],
+      "rationale": "Срок идентификации выгодоприобретателя."
+    },
+    {
+      "id": "T19",
+      "category": "499-П",
+      "query": "При каких условиях банк мог не проводить идентификацию повторно по первоначальной редакции 499-П?",
+      "targets": [
+        {
+          "number": "499-П",
+          "path": "п. 2.4",
+          "source_sha256": "62c24e1e8a5145c48d7002b8c6c47b95253d7c53f5d9bc4e1af72f06b8ef4d3c",
+          "first_page": 52,
+          "last_page": 52
+        }
+      ],
+      "rationale": "Совокупность условий освобождения от повторной идентификации."
+    },
+    {
+      "id": "T20",
+      "category": "499-П",
+      "query": "Какие копии или выписки из документов могли быть представлены для идентификации вместо оригинала по 499-П 2015 года?",
+      "targets": [
+        {
+          "number": "499-П",
+          "path": "п. 3.2",
+          "source_sha256": "62c24e1e8a5145c48d7002b8c6c47b95253d7c53f5d9bc4e1af72f06b8ef4d3c",
+          "first_page": 52,
+          "last_page": 53
+        }
+      ],
+      "rationale": "Оригиналы, заверенные копии и выписки."
+    },
+    {
+      "id": "T21",
+      "category": "499-П",
+      "query": "Сколько лет банк должен был хранить клиентское досье после прекращения отношений согласно публикации 499-П 2015 года?",
+      "targets": [
+        {
+          "number": "499-П",
+          "path": "п. 5.3",
+          "source_sha256": "62c24e1e8a5145c48d7002b8c6c47b95253d7c53f5d9bc4e1af72f06b8ef4d3c",
+          "first_page": 53,
+          "last_page": 53
+        }
+      ],
+      "rationale": "Минимальный срок хранения анкеты."
+    },
+    {
+      "id": "T22",
+      "category": "499-П",
+      "query": "Какие сведения из миграционной карты иностранного клиента собирались по приложению 1 к 499-П?",
+      "targets": [
+        {
+          "number": "499-П",
+          "path": "Приложение 1 / п. 1.5",
+          "source_sha256": "62c24e1e8a5145c48d7002b8c6c47b95253d7c53f5d9bc4e1af72f06b8ef4d3c",
+          "first_page": 55,
+          "last_page": 55
+        }
+      ],
+      "rationale": "Номер и даты миграционной карты."
+    },
+    {
+      "id": "T23",
+      "category": "499-П",
+      "query": "Какая информация о разрешении на лицензируемую деятельность юрлица включалась в сведения для идентификации по приложению 2 к 499-П?",
+      "targets": [
+        {
+          "number": "499-П",
+          "path": "Приложение 2 / п. 2.2",
+          "source_sha256": "62c24e1e8a5145c48d7002b8c6c47b95253d7c53f5d9bc4e1af72f06b8ef4d3c",
+          "first_page": 57,
+          "last_page": 57
+        }
+      ],
+      "rationale": "Сведения о лицензии."
+    },
+    {
+      "id": "T24",
+      "category": "499-П",
+      "query": "Какие данные об оценке риска клиента требовалось фиксировать в его досье по приложению 3 к 499-П?",
+      "targets": [
+        {
+          "number": "499-П",
+          "path": "Приложение 3 / п. 3",
+          "source_sha256": "62c24e1e8a5145c48d7002b8c6c47b95253d7c53f5d9bc4e1af72f06b8ef4d3c",
+          "first_page": 59,
+          "last_page": 59
+        }
+      ],
+      "rationale": "Степень риска и обоснование."
+    }
+  ],
+  "history_queries": [
+    {
+      "id": "H01a",
+      "category": "boundary",
+      "pair_id": "H01",
+      "query": "Какими способами банки осуществляют перевод денежных средств по банковским счетам?",
+      "as_of": "2023-08-10",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 1.3",
+          "version_id": "b2eb7a6c489c8cf4b34a8260eb0e15b57a58fde3b9515c62e9b9aa67a063b9ab",
+          "text_sha256": "eef3525ad36aeb113439ed0aec19091f65496cb37f7c9bf0e27f04f55d250cc7",
+          "valid_from": "2022-04-01",
+          "valid_to": "2023-08-11",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 1.3",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=20",
+              "first_page": 20,
+              "last_page": 20,
+              "text_sha256": "eef3525ad36aeb113439ed0aec19091f65496cb37f7c9bf0e27f04f55d250cc7"
+            },
+            {
+              "act_number": "762-П",
+              "path": "п. 10.1",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=39",
+              "first_page": 39,
+              "last_page": 39,
+              "text_sha256": "981742e244482d6f4909e269accb5146179b5a171af6cd09c42617e94acd718e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H01b",
+      "category": "boundary",
+      "pair_id": "H01",
+      "query": "Какими способами банки осуществляют перевод денежных средств по банковским счетам?",
+      "as_of": "2023-08-11",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 1.3",
+          "version_id": "852b2c07ada2324cb34036707e6dbdf66b982d49067a261435d2190894a232c1",
+          "text_sha256": "143aa68246a52a6a705e529920ff8030d41a08503064aed902b06418180764a4",
+          "valid_from": "2023-08-11",
+          "valid_to": "2026-12-10",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 1.3",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=20",
+              "first_page": 20,
+              "last_page": 20,
+              "text_sha256": "eef3525ad36aeb113439ed0aec19091f65496cb37f7c9bf0e27f04f55d250cc7"
+            },
+            {
+              "act_number": "6497-У",
+              "path": "п. 1.2",
+              "source_sha256": "97cfa493c1d638e8fa1b055a4f22fb32445564e951a505c2142a21f58ade6097",
+              "url": "https://www.cbr.ru/Queries/XsltBlock/File/144005/-1/2454#page=38",
+              "first_page": 38,
+              "last_page": 38,
+              "text_sha256": "7e43d7625473607543f9d93c4cd0a935589ad32a78b17d5919d02de6caf31d1f"
+            },
+            {
+              "act_number": "6497-У",
+              "path": "п. 2",
+              "source_sha256": "97cfa493c1d638e8fa1b055a4f22fb32445564e951a505c2142a21f58ade6097",
+              "url": "https://www.cbr.ru/Queries/XsltBlock/File/144005/-1/2454#page=38",
+              "first_page": 38,
+              "last_page": 38,
+              "text_sha256": "c779a3f4a80ba9aa481b04c7ae50c630eb40bc7cf961c8927b05fb6c70adf9d9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H02a",
+      "category": "boundary",
+      "pair_id": "H02",
+      "query": "Какими способами кредитная организация осуществляет перевод без открытия банковского счёта?",
+      "as_of": "2023-08-10",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 1.4",
+          "version_id": "130f7a4d13c9d03d6f5e6f762beb6a9bdbe2607b83e3d1e84a7b4da7fd73deea",
+          "text_sha256": "d19c1c19b475d060afe3b86bcd2c9608e64f4391c720d8a6bd927f8b70facf3d",
+          "valid_from": "2022-04-01",
+          "valid_to": "2023-08-11",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 1.4",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=20",
+              "first_page": 20,
+              "last_page": 20,
+              "text_sha256": "d19c1c19b475d060afe3b86bcd2c9608e64f4391c720d8a6bd927f8b70facf3d"
+            },
+            {
+              "act_number": "762-П",
+              "path": "п. 10.1",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=39",
+              "first_page": 39,
+              "last_page": 39,
+              "text_sha256": "981742e244482d6f4909e269accb5146179b5a171af6cd09c42617e94acd718e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H02b",
+      "category": "boundary",
+      "pair_id": "H02",
+      "query": "Какими способами кредитная организация осуществляет перевод без открытия банковского счёта?",
+      "as_of": "2023-08-11",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 1.4",
+          "version_id": "d301e14102a63d6e2fca8adbc210a9eb8c16d78f7807f3045d7f911d2183093d",
+          "text_sha256": "73556dbc46e8f38a7c12372976fe35068317d2c86ed2f652b0eef943442a54d1",
+          "valid_from": "2023-08-11",
+          "valid_to": "2026-12-10",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 1.4",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=20",
+              "first_page": 20,
+              "last_page": 20,
+              "text_sha256": "d19c1c19b475d060afe3b86bcd2c9608e64f4391c720d8a6bd927f8b70facf3d"
+            },
+            {
+              "act_number": "6497-У",
+              "path": "п. 1.3",
+              "source_sha256": "97cfa493c1d638e8fa1b055a4f22fb32445564e951a505c2142a21f58ade6097",
+              "url": "https://www.cbr.ru/Queries/XsltBlock/File/144005/-1/2454#page=38",
+              "first_page": 38,
+              "last_page": 38,
+              "text_sha256": "e1c0c4e90da4974594fd66989af5c6e68414cf5afd9c450417c9d7b465de50a8"
+            },
+            {
+              "act_number": "6497-У",
+              "path": "п. 2",
+              "source_sha256": "97cfa493c1d638e8fa1b055a4f22fb32445564e951a505c2142a21f58ade6097",
+              "url": "https://www.cbr.ru/Queries/XsltBlock/File/144005/-1/2454#page=38",
+              "first_page": 38,
+              "last_page": 38,
+              "text_sha256": "c779a3f4a80ba9aa481b04c7ae50c630eb40bc7cf961c8927b05fb6c70adf9d9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H03a",
+      "category": "boundary",
+      "pair_id": "H03",
+      "query": "Где установлены реквизиты и бумажная форма банковского ордера?",
+      "as_of": "2026-03-31",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 1.10",
+          "version_id": "096bec389e2c6c0e028aa20acc599d4b903c16884d54894bfe9c3d17f841d275",
+          "text_sha256": "4233ba194e0f357c8cd51ef24f900f4cbe9958cdaa22a1111387232adede962f",
+          "valid_from": "2022-04-01",
+          "valid_to": "2026-04-01",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 1.10",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=20",
+              "first_page": 20,
+              "last_page": 20,
+              "text_sha256": "4233ba194e0f357c8cd51ef24f900f4cbe9958cdaa22a1111387232adede962f"
+            },
+            {
+              "act_number": "762-П",
+              "path": "п. 10.1",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=39",
+              "first_page": 39,
+              "last_page": 39,
+              "text_sha256": "981742e244482d6f4909e269accb5146179b5a171af6cd09c42617e94acd718e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H03b",
+      "category": "boundary",
+      "pair_id": "H03",
+      "query": "Где установлены реквизиты и бумажная форма банковского ордера?",
+      "as_of": "2026-04-01",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 1.10",
+          "version_id": "6092b16c9b764cd94885f9b29b6807c8bcebbcf2b9d49dae9c7944785a4b0490",
+          "text_sha256": "5ae7d92a9715c5c7c78e3df9b88c27e334b420e68fde5ef82960fccb72230bf5",
+          "valid_from": "2026-04-01",
+          "valid_to": "2026-12-10",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 1.10",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=20",
+              "first_page": 20,
+              "last_page": 20,
+              "text_sha256": "4233ba194e0f357c8cd51ef24f900f4cbe9958cdaa22a1111387232adede962f"
+            },
+            {
+              "act_number": "7079-У",
+              "path": "п. 1.1",
+              "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+              "url": "https://www.cbr.ru/Queries/UniDbQuery/File/85920/-1/2571#page=31",
+              "first_page": 31,
+              "last_page": 31,
+              "text_sha256": "6019105fd6c4d8d9dc6ab83cb0a62ed906d4cd75097f9ab017d31d7c0a32b51d"
+            },
+            {
+              "act_number": "7079-У",
+              "path": "п. 2",
+              "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+              "url": "https://www.cbr.ru/Queries/UniDbQuery/File/85920/-1/2571#page=32",
+              "first_page": 32,
+              "last_page": 32,
+              "text_sha256": "2cc349824f4635b0617cc750fb0a6357abf7911d3b9d80397cf36a7c6f034858"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H04a",
+      "category": "boundary",
+      "pair_id": "H04",
+      "query": "В каких случаях используется платёжное распоряжение и где установлены его реквизиты?",
+      "as_of": "2026-03-31",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 1.12",
+          "version_id": "5ae2329ac4edfaa69678de328dea22a49de144c7e05fda3423fcf936fb58571a",
+          "text_sha256": "4982d90a5d1849496d79d86bece3ef8d3730ab3f0e93a4332980b4ed9b1d162d",
+          "valid_from": "2022-04-01",
+          "valid_to": "2026-04-01",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 1.12",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=21",
+              "first_page": 21,
+              "last_page": 21,
+              "text_sha256": "4982d90a5d1849496d79d86bece3ef8d3730ab3f0e93a4332980b4ed9b1d162d"
+            },
+            {
+              "act_number": "762-П",
+              "path": "п. 10.1",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=39",
+              "first_page": 39,
+              "last_page": 39,
+              "text_sha256": "981742e244482d6f4909e269accb5146179b5a171af6cd09c42617e94acd718e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H04b",
+      "category": "boundary",
+      "pair_id": "H04",
+      "query": "В каких случаях используется платёжное распоряжение и где установлены его реквизиты?",
+      "as_of": "2026-04-01",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 1.12",
+          "version_id": "fe64283141312aac479ee8261296cb3745a728dcedcbfcce533d1166331945d4",
+          "text_sha256": "9b6baa36c2fe78e2d80e5f97e19c1dce9f1938973304a15875f7b91c4212b9b5",
+          "valid_from": "2026-04-01",
+          "valid_to": "2026-12-10",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 1.12",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=21",
+              "first_page": 21,
+              "last_page": 21,
+              "text_sha256": "4982d90a5d1849496d79d86bece3ef8d3730ab3f0e93a4332980b4ed9b1d162d"
+            },
+            {
+              "act_number": "7079-У",
+              "path": "п. 1.3",
+              "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+              "url": "https://www.cbr.ru/Queries/UniDbQuery/File/85920/-1/2571#page=31",
+              "first_page": 31,
+              "last_page": 32,
+              "text_sha256": "248c73ca573ffa4f3b10b078d08190a8077ff30ee1b39d4114da7184c2061208"
+            },
+            {
+              "act_number": "7079-У",
+              "path": "п. 2",
+              "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+              "url": "https://www.cbr.ru/Queries/UniDbQuery/File/85920/-1/2571#page=32",
+              "first_page": 32,
+              "last_page": 32,
+              "text_sha256": "2cc349824f4635b0617cc750fb0a6357abf7911d3b9d80397cf36a7c6f034858"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H05a",
+      "category": "boundary",
+      "pair_id": "H05",
+      "query": "Как банк проверяет структуру электронного распоряжения и его реквизиты?",
+      "as_of": "2026-03-31",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 2.6",
+          "version_id": "97bc2f1e3b8efa5c3462cd8246121267ae4c522063b8a75c413998b4da32993b",
+          "text_sha256": "f25532f5372c54f0326e8c27305532c991585c423eeaf608c99e1cb83798cdeb",
+          "valid_from": "2022-04-01",
+          "valid_to": "2026-04-01",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 2.6",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=24",
+              "first_page": 24,
+              "last_page": 24,
+              "text_sha256": "f25532f5372c54f0326e8c27305532c991585c423eeaf608c99e1cb83798cdeb"
+            },
+            {
+              "act_number": "762-П",
+              "path": "п. 10.1",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=39",
+              "first_page": 39,
+              "last_page": 39,
+              "text_sha256": "981742e244482d6f4909e269accb5146179b5a171af6cd09c42617e94acd718e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H05b",
+      "category": "boundary",
+      "pair_id": "H05",
+      "query": "Как банк проверяет структуру электронного распоряжения и его реквизиты?",
+      "as_of": "2026-04-01",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 2.6",
+          "version_id": "30797940aea05f25938136703a44b616973e3b5896cc4ac682acc40b5f74d55e",
+          "text_sha256": "3705044780c16e26c12d4c27bf98f86b8ca33ae3d097d244bda889edfd795515",
+          "valid_from": "2026-04-01",
+          "valid_to": "2026-12-10",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 2.6",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=24",
+              "first_page": 24,
+              "last_page": 24,
+              "text_sha256": "f25532f5372c54f0326e8c27305532c991585c423eeaf608c99e1cb83798cdeb"
+            },
+            {
+              "act_number": "7079-У",
+              "path": "п. 1.6",
+              "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+              "url": "https://www.cbr.ru/Queries/UniDbQuery/File/85920/-1/2571#page=32",
+              "first_page": 32,
+              "last_page": 32,
+              "text_sha256": "2adf86a42c91bcce515cef43bb8ab4b72befbed8008de83edda540c7231af001"
+            },
+            {
+              "act_number": "7079-У",
+              "path": "п. 2",
+              "source_sha256": "8c224747b51e6935ad570a24e1f8e714a525fa68c2e33b14c97b804f7c240a0b",
+              "url": "https://www.cbr.ru/Queries/UniDbQuery/File/85920/-1/2571#page=32",
+              "first_page": 32,
+              "last_page": 32,
+              "text_sha256": "2cc349824f4635b0617cc750fb0a6357abf7911d3b9d80397cf36a7c6f034858"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H06a",
+      "category": "unchanged_control",
+      "pair_id": "H06",
+      "query": "Как долго действительно платёжное поручение для предъявления в банк?",
+      "as_of": "2026-03-31",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 5.4",
+          "version_id": "e0b443eb290a21f973b6512d200849817b791eef2942842dd9c67590e7dd2ca9",
+          "text_sha256": "f2d174bd13d333cd3f26249033ddb036ae975467b493412f14abf34c3cdd374b",
+          "valid_from": "2022-04-01",
+          "valid_to": "2026-12-10",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 5.4",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=32",
+              "first_page": 32,
+              "last_page": 32,
+              "text_sha256": "f2d174bd13d333cd3f26249033ddb036ae975467b493412f14abf34c3cdd374b"
+            },
+            {
+              "act_number": "762-П",
+              "path": "п. 10.1",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=39",
+              "first_page": 39,
+              "last_page": 39,
+              "text_sha256": "981742e244482d6f4909e269accb5146179b5a171af6cd09c42617e94acd718e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H06b",
+      "category": "unchanged_control",
+      "pair_id": "H06",
+      "query": "Как долго действительно платёжное поручение для предъявления в банк?",
+      "as_of": "2026-04-01",
+      "targets": [
+        {
+          "number": "762-П",
+          "path": "п. 5.4",
+          "version_id": "e0b443eb290a21f973b6512d200849817b791eef2942842dd9c67590e7dd2ca9",
+          "text_sha256": "f2d174bd13d333cd3f26249033ddb036ae975467b493412f14abf34c3cdd374b",
+          "valid_from": "2022-04-01",
+          "valid_to": "2026-12-10",
+          "sources": [
+            {
+              "act_number": "762-П",
+              "path": "п. 5.4",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=32",
+              "first_page": 32,
+              "last_page": 32,
+              "text_sha256": "f2d174bd13d333cd3f26249033ddb036ae975467b493412f14abf34c3cdd374b"
+            },
+            {
+              "act_number": "762-П",
+              "path": "п. 10.1",
+              "source_sha256": "9d2c360fd8135120fcbdb825f5ed28aa246b7370e6f3977d57f8ab0448c25143",
+              "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302#page=39",
+              "first_page": 39,
+              "last_page": 39,
+              "text_sha256": "981742e244482d6f4909e269accb5146179b5a171af6cd09c42617e94acd718e"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

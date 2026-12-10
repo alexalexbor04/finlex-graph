@@ -1,0 +1,24 @@
+{
+  "scope": "payment_systems_amendments_2022_2025",
+  "catalog_url": "https://cbr.ru/about_br/publ/vestnik-search/?stext=762-%D0%9F",
+  "documents": [
+    {
+      "number": "6104-У", "type": "Указание Банка России", "authority": "Банк России",
+      "title": "О внесении изменений в Положение Банка России от 29 июня 2021 года № 762-П «О правилах осуществления перевода денежных средств»",
+      "adopted_on": "2022-03-25", "registered_on": "2022-04-25", "registration_number": "68320", "published_on": "2022-04-26",
+      "effective_on_candidate": "2022-05-01", "edition_label": "Первоначальная публикация изменяющего акта",
+      "topic": "payment_systems", "url": "https://cbr.ru/Queries/XsltBlock/File/105012/-1/2358", "file": "6104-U.pdf",
+      "first_page": 57, "last_page": 58, "amends": "762-П",
+      "review_note": "Последняя страница содержит начало 6135-У. Выделить только 6104-У; проверить порядок колонок и сноски. Изменения приложений 1 и 12 не входят в первоначальный основной текст."
+    },
+    {
+      "number": "7079-У", "type": "Указание Банка России", "authority": "Банк России",
+      "title": "О внесении изменений в Положение Банка России от 29 июня 2021 года № 762-П «О правилах осуществления перевода денежных средств»",
+      "adopted_on": "2025-06-17", "registered_on": "2025-09-05", "registration_number": "83479", "published_on": "2025-09-15",
+      "effective_on_candidate": "2026-04-01", "edition_label": "Первоначальная публикация изменяющего акта",
+      "topic": "payment_systems", "url": "https://www.cbr.ru/Queries/UniDbQuery/File/85920/-1/2571", "file": "7079-U.pdf",
+      "first_page": 31, "last_page": 32, "amends": "762-П",
+      "review_note": "Проверить структуру операций, ссылки и сноски; не смешивать текст указания с консолидированным текстом положения."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+CREATE CONSTRAINT act_id IF NOT EXISTS FOR (n:Act) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT edition_id IF NOT EXISTS FOR (n:Edition) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT provision_id IF NOT EXISTS FOR (n:Provision) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT provision_version_id IF NOT EXISTS FOR (n:ProvisionVersion) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT authority_id IF NOT EXISTS FOR (n:Authority) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT term_id IF NOT EXISTS FOR (n:Term) REQUIRE n.id IS UNIQUE;
+CREATE INDEX act_number IF NOT EXISTS FOR (n:Act) ON (n.number_normalized);
+CREATE INDEX provision_path IF NOT EXISTS FOR (n:Provision) ON (n.path);
+CREATE CONSTRAINT referenced_act_id IF NOT EXISTS FOR (n:ReferencedAct) REQUIRE n.id IS UNIQUE;

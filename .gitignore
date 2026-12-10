@@ -1,0 +1,17 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+*.pyc
+coverage.out
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+!/data/processed/pilot.reviewed.json
+!/data/processed/expansion.reviewed.json
+!/data/processed/thematic.reviewed.json
+/data/evaluation/runs/
+/data/evaluation/final-runs/

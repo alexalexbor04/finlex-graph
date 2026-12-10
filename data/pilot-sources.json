@@ -1,0 +1,38 @@
+{
+  "scope": "historical_pilot_main_text_only",
+  "documents": [
+    {
+      "number": "762-П",
+      "type": "Положение Банка России",
+      "authority": "Банк России",
+      "title": "О правилах осуществления перевода денежных средств",
+      "adopted_on": "2021-06-29",
+      "registered_on": "2021-08-25",
+      "registration_number": "64765",
+      "published_on": "2021-08-30",
+      "edition_label": "Первоначальная публикация; основной текст без приложений",
+      "topic": "payment_systems",
+      "url": "https://www.cbr.ru/queries/xsltblock/file/117713/0/2302",
+      "first_page": 19,
+      "last_page": 39,
+      "file": "762-P.pdf"
+    },
+    {
+      "number": "6497-У",
+      "type": "Указание Банка России",
+      "authority": "Банк России",
+      "title": "О внесении изменений в главу 1 Положения Банка России от 29 июня 2021 года № 762-П «О правилах осуществления перевода денежных средств»",
+      "adopted_on": "2023-08-03",
+      "registered_on": "2023-08-10",
+      "registration_number": "74717",
+      "published_on": "2023-08-11",
+      "edition_label": "Первоначальная публикация изменяющего акта",
+      "topic": "payment_systems",
+      "url": "https://www.cbr.ru/Queries/XsltBlock/File/144005/-1/2454",
+      "first_page": 38,
+      "last_page": 38,
+      "file": "6497-U.pdf",
+      "amends": "762-П"
+    }
+  ]
+}
